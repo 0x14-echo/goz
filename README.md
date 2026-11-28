@@ -76,6 +76,6 @@ goz [seçenekler]
 
 ## Lisans
 
-Bu yazılım **UAC Lisansı (0x14 Ekosistemi)** ile lisanslanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+Bu yazılım **uac lisansı (0x14 Ekosistemi)** ile lisanslanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
 
 > *0x14 ekosistemi için yaratılmış bir programdır. 0x14 ekosisteminin gözü olması için itinayla tasarlanmıştır.*
