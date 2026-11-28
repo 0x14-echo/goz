@@ -1,0 +1,11 @@
+build/
+goz
+goz-asan
+goz-zig
+goz.exe
+tests/draw
+tests/wl_mock
+*.mp4
+*.o
+*.log
+.DS_Store
